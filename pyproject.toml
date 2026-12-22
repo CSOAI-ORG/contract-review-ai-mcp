@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "contract-review-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "MCP server for contract review ai. Features analyze contract, extract clauses, identify risks. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,6 +25,7 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+contract-review-ai-mcp = "server:main"
 contract_review_ai_mcp = "server:main"
 
 [tool.pytest.ini_options]
