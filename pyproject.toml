@@ -9,7 +9,7 @@ description = "MCP server for contract review ai. Features analyze contract, ext
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [{name = "MEOK AI Labs", email = "nicholas@meok.ai"}]
-dependencies = ["mcp>=1.0.0"]
+dependencies = ["mcp>=1.0.0,<2"]
 keywords = ["mcp", "ai", "meok", "contract", "review"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -21,8 +21,7 @@ classifiers = [
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/contract-review-ai-mcp"
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["server.py", "auth_middleware.py"]
+packages = ["contract_review_ai_mcp"]
 
 [project.scripts]
 contract-review-ai-mcp = "contract_review_ai_mcp.server:main"
